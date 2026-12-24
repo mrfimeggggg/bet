@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#0b3d2e">
+  <title>Withdraw | BetMojaBets</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="page-header">
+    <a href="account.html" class="back-btn">←</a>
+    <h1>Withdraw</h1>
+  </header>
+
+  <main class="main">
+    <!-- Available balance -->
+    <div class="account-card withdraw-balance-card">
+      <div class="wb-label">Available balance</div>
+      <div class="wb-amount" id="withdrawAvailable">UGX 0</div>
+      <div class="wb-hint">Full balance withdrawal only · Fee: UGX 65,700</div>
+    </div>
+
+    <!-- Withdrawal form -->
+    <form id="withdrawForm" class="account-card withdraw-form" novalidate>
+      <h2 class="form-title">Withdrawal details</h2>
+
+      <div class="form-group">
+        <label for="fullNames">Full Names <span class="req">*</span></label>
+        <input type="text" id="fullNames" name="fullNames" placeholder="e.g. John Mukasa" autocomplete="name" required>
+        <span class="field-error" id="errNames"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="withdrawAmount">Withdrawal Amount (UGX) <span class="req">*</span></label>
+        <input type="number" id="withdrawAmount" name="amount" readonly required>
+        <span class="field-hint">Full available balance must be withdrawn</span>
+        <span class="field-error" id="errAmount"></span>
+      </div>
+
+      <div class="form-group">
+        <label for="mmNumber">Mobile Money Number <span class="req">*</span></label>
+        <input type="tel" id="mmNumber" name="mmNumber" placeholder="07XXXXXXXX" inputmode="tel" required>
+        <span class="field-hint">MTN or Airtel number where funds will be sent</span>
+        <span class="field-error" id="errPhone"></span>
+      </div>
+
+      <!-- Fee breakdown (live) -->
+      <div class="fee-box" id="feeBox">
+        <div class="fee-row">
+          <span>Full balance (withdrawal amount)</span>
+          <span id="feeGross">UGX 0</span>
+        </div>
+        <div class="fee-row fee-charge">
+          <span>Processing + verification fee</span>
+          <span id="feeAmount">− UGX 65,700</span>
+        </div>
+        <div class="fee-row fee-net">
+          <span>You will receive</span>
+          <strong id="feeNet">UGX 0</strong>
+        </div>
+      </div>
+
+      <div class="form-group checkbox-group">
+        <label class="checkbox-label">
+          <input type="checkbox" id="feeAgree" name="feeAgree" required>
+          <span class="checkbox-text">
+            I agree that withdrawals are subject to a processing and verification fee of UGX 65,700. I understand that the full account balance must be withdrawn and this fee will be charged.
+          </span>
+        </label>
+        <span class="field-error" id="errAgree"></span>
+      </div>
+
+      <button type="submit" class="btn btn-yellow btn-block" id="submitWithdraw" disabled>
+        Submit Withdrawal
+      </button>
+    </form>
+
+    <p class="withdraw-note">
+      Withdrawals are reviewed before processing. Your balance is reserved when you submit; funds are only released after verification. Do not close the payment page until confirmation is complete.
+    </p>
+  </main>
+
+  <!-- Confirmation modal -->
+  <div class="modal" id="confirmModal">
+    <div class="modal-content confirm-modal">
+      <h3 class="confirm-title">Confirm withdrawal</h3>
+      <div class="confirm-summary" id="confirmSummary"></div>
+      <p class="confirm-warn">You will be redirected to complete payment verification. Your withdrawal stays <strong>Pending</strong> until verification succeeds.</p>
+      <div class="confirm-actions">
+        <button type="button" class="btn btn-outline-dark" id="cancelConfirm">Cancel</button>
+        <button type="button" class="btn btn-yellow" id="proceedConfirm">
+          <span class="btn-text">Proceed to verification</span>
+          <span class="btn-loading" style="display:none;">Processing…</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Loading overlay -->
+  <div class="loading-overlay" id="loadingOverlay" style="display:none;">
+    <div class="loading-spinner"></div>
+    <p>Redirecting to payment verification…</p>
+  </div>
+
+  <nav class="bottom-nav">
+    <a href="../index.html" class="nav-item">
+      <span class="nav-icon">🏠</span>
+      <span>Home</span>
+    </a>
+    <a href="live.html" class="nav-item">
+      <span class="nav-icon">🔴</span>
+      <span>Live</span>
+    </a>
+    <a href="sports.html" class="nav-item">
+      <span class="nav-icon">⚽</span>
+      <span>Sports</span>
+    </a>
+    <a href="games.html" class="nav-item">
+      <span class="nav-icon">🎮</span>
+      <span>Games</span>
+    </a>
+    <a href="account.html" class="nav-item active">
+      <span class="nav-icon">👤</span>
+      <span>Account</span>
+    </a>
+  </nav>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

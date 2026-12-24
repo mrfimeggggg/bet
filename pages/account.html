@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#0b3d2e">
+  <title>Account | BetMojaBets</title>
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="icon" href="../images/logo.svg" type="image/svg+xml">
+</head>
+<body>
+  <header class="page-header">
+    <a href="../index.html" class="back-btn">←</a>
+    <h1>My Account</h1>
+  </header>
+
+  <main class="main">
+    <div class="account-card" style="padding:20px;text-align:center;">
+      <div style="font-size:40px;margin-bottom:8px;">👤</div>
+      <div id="accountPhone" style="font-weight:600;font-size:16px;">Not logged in</div>
+      <div style="margin-top:12px;font-size:13px;color:var(--grey-text);">Balance</div>
+      <div id="accountBalance" style="font-size:24px;font-weight:700;color:var(--green-dark);">UGX 0</div>
+      <a href="deposit.html" class="btn btn-yellow" style="margin-top:14px;">Deposit</a>
+    </div>
+
+    <div class="account-card">
+      <a href="deposit.html" class="account-item">
+        <span class="icon">💰</span>
+        <span>Deposit</span>
+        <span class="arrow">›</span>
+      </a>
+      <a href="withdraw.html" class="account-item">
+        <span class="icon">💸</span>
+        <span>Withdraw</span>
+        <span class="arrow">›</span>
+      </a>
+      <a href="history.html" class="account-item">
+        <span class="icon">📋</span>
+        <span>My Bets & History</span>
+        <span class="arrow">›</span>
+      </a>
+      <a href="#" class="account-item">
+        <span class="icon">🎁</span>
+        <span>Bonuses & Promos</span>
+        <span class="arrow">›</span>
+      </a>
+    </div>
+
+    <div class="account-card">
+      <a href="#" class="account-item">
+        <span class="icon">❓</span>
+        <span>Help & Support</span>
+        <span class="arrow">›</span>
+      </a>
+      <a href="#" class="account-item">
+        <span class="icon">📜</span>
+        <span>Terms & Conditions</span>
+        <span class="arrow">›</span>
+      </a>
+      <a href="#" class="account-item">
+        <span class="icon">🔒</span>
+        <span>Responsible Gaming</span>
+        <span class="arrow">›</span>
+      </a>
+    </div>
+
+    <button class="btn btn-block" id="logoutBtn" style="background:#e53935;color:white;margin-top:8px;">Logout</button>
+
+    <p style="text-align:center;font-size:11px;color:var(--grey-text);margin-top:24px;padding:0 16px;">
+      You must be 18+ to bet. Betting can be addictive. Play responsibly.<br>
+      BetMojaBets · Licensed sports betting · Uganda
+    </p>
+  </main>
+
+  <nav class="bottom-nav">
+    <a href="../index.html" class="nav-item">
+      <span class="nav-icon">🏠</span>
+      <span>Home</span>
+    </a>
+    <a href="live.html" class="nav-item">
+      <span class="nav-icon">🔴</span>
+      <span>Live</span>
+    </a>
+    <a href="sports.html" class="nav-item">
+      <span class="nav-icon">⚽</span>
+      <span>Sports</span>
+    </a>
+    <a href="games.html" class="nav-item">
+      <span class="nav-icon">🎮</span>
+      <span>Games</span>
+    </a>
+    <a href="account.html" class="nav-item active">
+      <span class="nav-icon">👤</span>
+      <span>Account</span>
+    </a>
+  </nav>
+
+  <script src="../js/data.js"></script>
+  <script src="../js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 48" width="200" height="48">
+  <rect width="200" height="48" rx="8" fill="#0b3d2e"/>
+  <text x="14" y="32" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#ffffff">BetMoja</text>
+  <text x="118" y="32" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" fill="#ffc400">Bets</text>
+  <!-- small ball -->
+  <circle cx="185" cy="24" r="9" fill="#ffc400"/>
+  <path d="M185 15 Q190 24 185 33 Q180 24 185 15" fill="none" stroke="#0b3d2e" stroke-width="1.2"/>
+  <path d="M176 24 H194" fill="none" stroke="#0b3d2e" stroke-width="1.2"/>
+</svg>
